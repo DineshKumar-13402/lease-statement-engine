@@ -1,0 +1,45 @@
+label_code,lang_code,label_text
+TITLE,EN,Lease statement
+TITLE,FR,Relevé de location
+LEASE_NO,EN,Lease number
+LEASE_NO,FR,Numéro de contrat
+MONTH,EN,Statement month
+MONTH,FR,Mois du relevé
+VEHICLE,EN,Vehicle
+VEHICLE,FR,Véhicule
+DUE,EN,Payment due
+DUE,FR,Loyer dû
+PAID,EN,Amount paid
+PAID,FR,Montant payé
+PROGRESS,EN,Lease progress
+PROGRESS,FR,Avancement du contrat
+MONTHS_LEFT,EN,months left
+MONTHS_LEFT,FR,mois restants
+OF,EN,of
+OF,FR,sur
+CURRENT,EN,Your account is up to date.
+CURRENT,FR,Votre compte est à jour.
+LATE,EN,Your payment is late. Days late:
+LATE,FR,Votre paiement est en retard. Jours de retard :
+COMPARE,EN,This month and last month
+COMPARE,FR,Ce mois et le mois précédent
+THIS_MONTH,EN,This month
+THIS_MONTH,FR,Ce mois
+LAST_MONTH,EN,Last month
+LAST_MONTH,FR,Mois précédent
+REMAINING,EN,Payments still to come
+REMAINING,FR,Loyers à venir
+PAID_THROUGH,EN,Paid through
+PAID_THROUGH,FR,Payé jusqu'au
+DAYS_LATE,EN,Days late
+DAYS_LATE,FR,Jours de retard
+END_TITLE,EN,At the end of your lease
+END_TITLE,FR,À la fin de votre contrat
+END_DATE,EN,Scheduled end
+END_DATE,FR,Fin prévue
+BUY_PRICE,EN,Price to keep the vehicle
+BUY_PRICE,FR,Prix pour garder le véhicule
+VALUE_START,EN,Vehicle value at the start
+VALUE_START,FR,Valeur initiale du véhicule
+FOOT,EN,Demonstration built from public SEC filings. This is not a bill and was not issued by the lessor.
+FOOT,FR,Démonstration établie à partir de données publiques de la SEC. Ceci n'est pas une facture et n'émane pas du loueur.
